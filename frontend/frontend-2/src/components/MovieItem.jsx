@@ -2,7 +2,7 @@ function MovieItem({ movie, deleteMovie }) {
   return (
     <div className="movie">
       <div>
-        <strong>{movie.name}</strong>
+        <div>{movie.name}</div>
         <div>{"⭐".repeat(movie.rating)}</div>
       </div>
       <button onClick={() => deleteMovie(movie.id)}>🗑</button>
