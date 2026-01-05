@@ -1,0 +1,109 @@
+body {
+  background: linear-gradient(135deg, #5f2c82, #49a09d);
+  min-height: 100vh;
+  margin: 0;
+}
+
+.app {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  box-shadow: 0 25px 45px rgba(0,0,0,0.25);
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.app p {
+  text-align: center;
+  opacity: 0.9;
+}
+
+/* SEARCH */
+.search {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+/* CLEAR ALL */
+.clear {
+  background: transparent;
+  border: none;
+  color: #ffcccc;
+  cursor: pointer;
+  float: right;
+  margin-bottom: 10px;
+}
+
+/* FORM */
+.form {
+  background: rgba(255,255,255,0.15);
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.form input,
+.form select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.form button {
+  width: 100%;
+  background: #ffd60a;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* MOVIE ITEM */
+.movie {
+  background: rgba(255,255,255,0.2);
+  padding: 12px 15px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.movie strong {
+  display: block;
+  font-size: 15px;
+}
+
+.movie div {
+  color: gold;
+  font-size: 14px;
+}
+
+/* DELETE BUTTON */
+.movie button {
+  background: rgba(255,0,0,0.3);
+  border: none;
+  border-radius: 10px;
+  padding: 6px 10px;
+  color: white;
+  cursor: pointer;
+}
+
+.movie button:hover {
+  background: rgba(255,0,0,0.6);
+}
