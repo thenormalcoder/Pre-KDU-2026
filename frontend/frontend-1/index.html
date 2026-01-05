@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Focus Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <div class="timer-card">
+            <h1 class="title">Focus Timer</h1>
+            <p class="subtitle">Stay productive with the Pomodoro technique</p>
+
+            <div id="time-display" class="time">25:00</div>
+
+            <div class="controls">
+                <button id="start-btn" class="btn start">Start</button>
+                <button id="pause-btn" class="btn pause">Pause</button>
+                <button id="reset-btn" class="btn reset">Reset</button>
+            </div>
+
+            <div class="custom">
+                <input type="number" id="minutes-input" placeholder="Minutes (1–60)">
+                <button id="set-timer-btn" class="btn set">Set Timer</button>
+            </div>
+
+            <div class="sessions">
+                 Sessions Completed:
+                <span id="sessions-count">0</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
