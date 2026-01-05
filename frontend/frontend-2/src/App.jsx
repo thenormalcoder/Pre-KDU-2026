@@ -1,8 +1,11 @@
 import { useState } from "react";
 import MovieForm from "./components/MovieForm";
 import MovieList from "./components/MovieList";
+import CountdownButton from "./components/CountdownButton";
 import "./App.css";
-
+import SuccessPage from "./components/SuccessPage";
+import { Link } from "react-router-dom";
+import { Routes, Route } from 'react-router-dom'
 function App() {
   const [movies, setMovies] = useState([]);
   const [search, setSearch] = useState("");
@@ -24,6 +27,11 @@ function App() {
   );
 
   return (
+    <>
+    <Routes>
+      
+      <Route path="/about" element={<SuccessPage />} />
+    </Routes>
     <div className="app">
       <h1>🎬 Movie Watchlist</h1>
 
@@ -53,7 +61,12 @@ function App() {
       {movies.length === 0 && (
         <p>Your watchlist is empty. Add your first movie!</p>
       )}
+     <Link to="/about"><CountdownButton initialSeconds={10} onCompleteMessage="Watch this now" /></Link>
+      <Link to="/about"><CountdownButton initialSeconds={5} onCompleteMessage="Watch this now" /></Link>
+      <Link to="/about"><CountdownButton initialSeconds={15} onCompleteMessage="Watch this now" /></Link>
     </div>
+
+    </>
   );
 }
 
